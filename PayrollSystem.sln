@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PayrollSystem", "PayrollSystem\PayrollSystem.csproj", "{FC885DE9-1F95-4026-A85A-776B63676805}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FC885DE9-1F95-4026-A85A-776B63676805}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC885DE9-1F95-4026-A85A-776B63676805}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC885DE9-1F95-4026-A85A-776B63676805}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC885DE9-1F95-4026-A85A-776B63676805}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4F724D36-0558-4F8B-91F5-461EFF9BDCC8}
+	EndGlobalSection
+EndGlobal

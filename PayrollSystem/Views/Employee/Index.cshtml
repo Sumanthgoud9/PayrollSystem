@@ -1,0 +1,72 @@
+﻿@model List<PayrollSystem.Models.Employee>
+
+@{
+    ViewData["Title"] = "Employees";
+}
+
+<div class="container mt-4">
+
+    <!-- Page header -->
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>👥 Employee List</h2>
+        <a asp-action="Create" class="btn btn-primary">+ Add New Employee</a>
+    </div>
+
+    <!-- Success / Error messages -->
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger">@TempData["Error"]</div>
+    }
+
+    <!-- Employee table -->
+    <table class="table table-bordered table-hover">
+        <thead class="table-dark">
+            <tr>
+                <th>ID</th>
+                <th>Full Name</th>
+                <th>Email</th>
+                <th>Department</th>
+                <th>Basic Salary</th>
+                <th>Hire Date</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @if (Model.Count == 0)
+            {
+                <tr>
+                    <td colspan="7" class="text-center text-muted">
+                        No employees found. Click "Add New Employee" to get started.
+                    </td>
+                </tr>
+            }
+            else
+            {
+                @foreach (var emp in Model)
+                {
+                    <tr>
+                        <td>@emp.EmployeeID</td>
+                        <td>@emp.FullName</td>
+                        <td>@emp.Email</td>
+                        <td>@emp.DepartmentName</td>
+                        <td>$@emp.BasicSalary.ToString("N2")</td>
+                        <td>@emp.HireDate.ToString("dd MMM yyyy")</td>
+                        <td>
+                            <a asp-action="Details" asp-route-id="@emp.EmployeeID"
+                               class="btn btn-sm btn-info">View</a>
+                            <a asp-action="Edit" asp-route-id="@emp.EmployeeID"
+                               class="btn btn-sm btn-warning">Edit</a>
+                            <a asp-action="Delete" asp-route-id="@emp.EmployeeID"
+                               class="btn btn-sm btn-danger"
+                               onclick="return confirm('Are you sure?')">Delete</a>
+                        </td>
+                    </tr>
+                }
+            }
+        </tbody>
+    </table>
+</div>
